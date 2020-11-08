@@ -1,0 +1,27 @@
+# Element:OnCollisionStart
+
+**Side:** Server | Client  
+
+**Description:** Called whenever this element collides with another one.  
+**Returns:** `false` to prevent the collision, `true` to let the collision go on.  
+**Return combination:** &&
+
+**Parameters:**
+1. self: Triggered entity
+2. other: Triggering entity
+
+
+**Remarks:** `EnableCollisionCallbacks` must have been called on the entity for this event to trigger.
+
+**Example code**:
+
+```lua
+entity:On("init", function (self)
+	self:EnableCollisionCallbacks(true)
+end)
+
+entity:On("collisionstart", function (self, other)
+	print("I collided with " .. tostring(other))
+	return true
+end)
+```
