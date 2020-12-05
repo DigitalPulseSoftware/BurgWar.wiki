@@ -1,4 +1,4 @@
-# RegisterClientAssets ![Shared](images/shared_16.svg) 
+# [API:](API) RegisterClientAssets <img src="images/shared_16.svg" width="24" /> 
 
 ## Description:
 Registers an asset that can then be used client-side.  

@@ -1,48 +1,48 @@
-### ![Shared](images/shared_16.svg) Global 
-- ![Shared](images/shared_16.svg) [RegisterClientAssets](API---Global-RegisterClientAssets)
-- ![Shared](images/shared_16.svg) [RegisterClientScripts](API---Global-RegisterClientScripts)
+### <img src="images/shared_16.svg" width="24" /> Global 
+- <img src="images/shared_16.svg" width="24" /> [RegisterClientAssets](API---Global-RegisterClientAssets)
+- <img src="images/shared_16.svg" width="24" /> [RegisterClientScripts](API---Global-RegisterClientScripts)
 
-### ![Shared](images/shared_16.svg) assets
-- ![Shared](images/shared_16.svg) [assets.GetTexture](API---assets.GetTexture)
+### <img src="images/shared_16.svg" width="24" /> assets
+- <img src="images/shared_16.svg" width="24" /> [assets.GetTexture](API---assets.GetTexture)
 
-### ![Shared](images/shared_16.svg) match
-- ![Server](images/server_16.svg) [match.BroadcastPacket](API---match.BroadcastPacket) 
-- ![Shared](images/shared_16.svg) [match.CreateEntity](API---match.CreateEntity)
-- ![Server](images/server_16.svg) [match.CreateWeapon](API---match.CreateWeapon)
-- ![Client](images/client_16.svg) [match.GetCamera](API---match.GetCamera)
-- ![Shared](images/shared_16.svg) [match.GetEntitiesByClass](API---match.GetEntitiesByClass)
-- ![Shared](images/shared_16.svg) [match.GetGamemode](API---match.GetGamemode)
-- ![Shared](images/shared_16.svg) [match.GetLocalTick](API---match.GetLocalTick)
-- ![Shared](images/shared_16.svg) [match.GetMilliseconds](API---match.GetMilliseconds)
-- ![Shared](images/shared_16.svg) [match.GetPlayers](API---match.GetPlayers)
-- ![Shared](images/shared_16.svg) [match.GetSeconds](API---match.GetSeconds)
-- ![Shared](images/shared_16.svg) [match.GetTick](API---match.GetTick)
-- ![Shared](images/shared_16.svg) [match.GetTickDuration](API---match.GetTickDuration)
+### <img src="images/shared_16.svg" width="24" /> match
+- <img src="images/server_16.svg" width="24" /> [match.BroadcastPacket](API---match.BroadcastPacket) 
+- <img src="images/shared_16.svg" width="24" /> [match.CreateEntity](API---match.CreateEntity)
+- <img src="images/server_16.svg" width="24" /> [match.CreateWeapon](API---match.CreateWeapon)
+- <img src="images/shared_16.svg" width="24" /> [match.GetCamera](API---match.GetCamera)
+- <img src="images/shared_16.svg" width="24" /> [match.GetEntitiesByClass](API---match.GetEntitiesByClass)
+- <img src="images/shared_16.svg" width="24" /> [match.GetGamemode](API---match.GetGamemode)
+- <img src="images/shared_16.svg" width="24" /> [match.GetLocalTick](API---match.GetLocalTick)
+- <img src="images/shared_16.svg" width="24" /> [match.GetMilliseconds](API---match.GetMilliseconds)
+- <img src="images/shared_16.svg" width="24" /> [match.GetPlayers](API---match.GetPlayers)
+- <img src="images/shared_16.svg" width="24" /> [match.GetSeconds](API---match.GetSeconds)
+- <img src="images/shared_16.svg" width="24" /> [match.GetTick](API---match.GetTick)
+- <img src="images/shared_16.svg" width="24" /> [match.GetTickDuration](API---match.GetTickDuration)
 
-### ![Shared](images/shared_16.svg) packet
-- ![Shared](images/shared_16.svg) [packet.NewPacket](API---packet.NewPacket)
-- ![Shared](images/shared_16.svg) [packet.SetHandler](API---packet.SetHandler)
+### <img src="images/shared_16.svg" width="24" /> packet
+- <img src="images/shared_16.svg" width="24" /> [packet.NewPacket](API---packet.NewPacket)
+- <img src="images/shared_16.svg" width="24" /> [packet.SetHandler](API---packet.SetHandler)
 
-### ![Client](images/client_16.svg) particle
-- ![Client](images/client_16.svg) [particle.CreateGroup](API---particle.CreateGroup)
+### <img src="images/shared_16.svg" width="24" /> particle
+- <img src="images/shared_16.svg" width="24" /> [particle.CreateGroup](API---particle.CreateGroup)
 
-### ![Shared](images/shared_16.svg) physics
-- ![Shared](images/shared_16.svg) [physics.CreateDampenedSpringConstraint](API---physics.CreateDampenedSpringConstraint)
-- ![Shared](images/shared_16.svg) [physics.CreatePinConstraint](API---physics.CreatePinConstraint)
-- ![Shared](images/shared_16.svg) [physics.CreatePivotConstraint](API---physics.CreatePivotConstraint)
-- ![Shared](images/shared_16.svg) [physics.CreateRotaryLimitConstraint](API---physics.CreateRotaryLimitConstraint)
-- ![Shared](images/shared_16.svg) [physics.RegionQuery](API---physics.RegionQuery)
-- ![Shared](images/shared_16.svg) [physics.Trace](API---physics.Trace)
-- ![Shared](images/shared_16.svg) [physics.TraceMultiple](API---physics.TraceMultiple)
+### <img src="images/shared_16.svg" width="24" /> physics
+- <img src="images/shared_16.svg" width="24" /> [physics.CreateDampenedSpringConstraint](API---physics.CreateDampenedSpringConstraint)
+- <img src="images/shared_16.svg" width="24" /> [physics.CreatePinConstraint](API---physics.CreatePinConstraint)
+- <img src="images/shared_16.svg" width="24" /> [physics.CreatePivotConstraint](API---physics.CreatePivotConstraint)
+- <img src="images/shared_16.svg" width="24" /> [physics.CreateRotaryLimitConstraint](API---physics.CreateRotaryLimitConstraint)
+- <img src="images/shared_16.svg" width="24" /> [physics.RegionQuery](API---physics.RegionQuery)
+- <img src="images/shared_16.svg" width="24" /> [physics.Trace](API---physics.Trace)
+- <img src="images/shared_16.svg" width="24" /> [physics.TraceMultiple](API---physics.TraceMultiple)
 
-### ![Client](images/client_16.svg) render 
-- ![Client](images/client_16.svg) [render.GetFrameTime](API---render.GetFrameTime)
+### <img src="images/shared_16.svg" width="24" /> render 
+- <img src="images/shared_16.svg" width="24" /> [render.GetFrameTime](API---render.GetFrameTime)
 
-### ![Shared](images/shared_16.svg) scripts
-- ![Shared](images/shared_16.svg) [script.ReloadAll](API---script.ReloadAll)
+### <img src="images/shared_16.svg" width="24" /> scripts
+- <img src="images/shared_16.svg" width="24" /> [script.ReloadAll](API---script.ReloadAll)
 
-### ![Client](images/client_16.svg) sound
-- ![Client](images/client_16.svg) [sound.CreateMusicFromFile](API---sound.CreateMusicFromFile)
+### <img src="images/shared_16.svg" width="24" /> sound
+- <img src="images/shared_16.svg" width="24" /> [sound.CreateMusicFromFile](API---sound.CreateMusicFromFile)
 
-### ![Shared](images/shared_16.svg) timer
-- ![Shared](images/shared_16.svg) [timer.Create](API---timer.Create)
+### <img src="images/shared_16.svg" width="24" /> timer
+- <img src="images/shared_16.svg" width="24" /> [timer.Create](API---timer.Create)

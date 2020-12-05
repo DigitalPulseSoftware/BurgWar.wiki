@@ -1,4 +1,4 @@
-# [API:](API) RegisterClientScripts ![Shared](images/shared_16.svg) 
+# [API:](API) RegisterClientScripts <img src="images/shared_16.svg" width="24" /> 
 
 ## Description:
 Registers a script file that will be downloaded and used client-side.  
