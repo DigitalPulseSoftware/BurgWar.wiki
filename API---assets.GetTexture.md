@@ -15,7 +15,7 @@ assets.GetTexture([filepath: `string`]) -> texture: `Texture` | `nil`
 
 ## Remarks:
 1. If the texture is not already loaded, it will be loaded during this call (which may take some time).
-2. <img src="images/shared_16.svg" width="24" /> This function will fail if the image file has not been registered server-side using [RegisterClientAssets](API---Global-RegisterClientAssets), independently from the file existence on the host filesystem.
+2. <img src="images/shared_16.svg" width="16" /> This function will fail if the image file has not been registered server-side using [RegisterClientAssets](API---Global-RegisterClientAssets), independently from the file existence on the host filesystem.
 
 ## Example code
 
