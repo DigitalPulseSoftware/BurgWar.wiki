@@ -1,6 +1,13 @@
 ### <img src="images/shared_16.svg" width="24" /> Global 
-- <img src="images/shared_16.svg" width="20" /> [RegisterClientAssets](API---Global-RegisterClientAssets)
-- <img src="images/shared_16.svg" width="20" /> [RegisterClientScripts](API---Global-RegisterClientScripts)
+- <img src="images/shared_16.svg" width="20" /> [include](API---include)
+- <img src="images/shared_16.svg" width="20" /> [print](API---pprint)
+- <img src="images/shared_16.svg" width="20" /> [pprint](API---pprint)
+- <img src="images/shared_16.svg" width="20" /> [tostring](API---tostring)
+- <img src="images/shared_16.svg" width="20" /> [AssertMetatable](API---AssertMetatable)
+- <img src="images/shared_16.svg" width="20" /> [GetMetatable](API---GetMetatable)
+- <img src="images/shared_16.svg" width="20" /> [RegisterClientAssets](API---RegisterClientAssets)
+- <img src="images/shared_16.svg" width="20" /> [RegisterClientScripts](API---RegisterClientScripts)
+- <img src="images/shared_16.svg" width="20" /> [RegisterMetatable](API---RegisterMetatable)
 
 ### <img src="images/shared_16.svg" width="24" /> assets
 - <img src="images/shared_16.svg" width="20" /> [assets.GetTexture](API---assets.GetTexture)
