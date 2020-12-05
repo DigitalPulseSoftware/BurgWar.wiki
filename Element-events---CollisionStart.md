@@ -1,4 +1,4 @@
-# Element:OnCollisionStart
+# Element event:CollisionStart
 
 **Side:** Server | Client  
 
@@ -7,8 +7,8 @@
 **Return combination:** &&
 
 **Parameters:**
-1. self: Triggered entity
-2. other: Triggering entity
+1. `self`: Triggered entity.
+2. `other`: Triggering entity.
 
 
 **Remarks:** `EnableCollisionCallbacks` must have been called on the entity for this event to trigger.
@@ -16,11 +16,11 @@
 **Example code**:
 
 ```lua
-entity:On("init", function (self)
+entity:On("Init", function (self)
 	self:EnableCollisionCallbacks(true)
 end)
 
-entity:On("collisionstart", function (self, other)
+entity:On("CollisionStart", function (self, other)
 	print("I collided with " .. tostring(other))
 	return true
 end)
