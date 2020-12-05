@@ -24,7 +24,7 @@ A simple script which loads a texture and print its size.
 ```lua
 local texture = assets.GetTexture("texture.png")
 if (texture) then
-	print("Texture size", texture)
+	print("Texture size", texture:GetSize())
 else
 	print("Texture couldn't be loaded")
 end
