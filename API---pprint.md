@@ -28,9 +28,9 @@ pprint(true, 1.24, "str", Vec2(10, 20))
 --[[ 
 Prints the table content:
 {
-    1 = Hello
-    2 = World
-    key = value
+	1 = Hello
+	2 = World
+	key = value
 }
 ]]
 pprint({ "Hello", "World", key = "value" })
