@@ -12,5 +12,5 @@ None, instances can only be obtained using functions from this list:
 
 ## Methods
 
-- <img src="images/shared_16.svg" width="20" /> [texture:GetSize()](API---Texture:GetSize())
+- <img src="images/shared_16.svg" width="20" /> [texture:GetSize()](API---Texture：GetSize())
 

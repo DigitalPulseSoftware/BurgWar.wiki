@@ -60,5 +60,5 @@
 # Classes
 
 ### <img src="images/shared_16.svg" width="24" /> [Texture](Texture)
-- <img src="images/shared_16.svg" width="20" /> [texture:GetSize()](API---Texture:GetSize())
+- <img src="images/shared_16.svg" width="20" /> [texture:GetSize()](API---Texture：GetSize())
 
