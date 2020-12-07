@@ -49,7 +49,7 @@
 - <img src="images/client_16.svg" width="20" /> [render.GetFrameTime](API---render.GetFrameTime)
 
 ### <img src="images/shared_16.svg" width="24" /> scripts
-- <img src="images/shared_16.svg" width="20" /> [script.ReloadAll](API---script.ReloadAll)
+- <img src="images/shared_16.svg" width="20" /> [scripts.ReloadAll](API---scripts.ReloadAll)
 
 ### <img src="images/client_16.svg" width="24" /> sound
 - <img src="images/client_16.svg" width="20" /> [sound.CreateMusicFromFile](API---sound.CreateMusicFromFile)
