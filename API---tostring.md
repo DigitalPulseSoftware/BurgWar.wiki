@@ -32,9 +32,9 @@ print(tostring({ "Hello", "World", key = "value" }))
 --[[ 
 Prints the table content:
 {
-    1 = Hello
-    2 = World
-    key = value
+	1 = Hello
+	2 = World
+	key = value
 }
 ]]
 print(tostring({ "Hello", "World", key = "value" }, true))
