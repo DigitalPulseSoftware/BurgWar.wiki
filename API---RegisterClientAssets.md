@@ -5,7 +5,7 @@ Registers an asset that can then be used client-side.
 When a player joins the server, they will download all assets they don't have, either from FastDL or from the server itself.  
 
 ## Prototype:
-RegisterClientAssets(asset: `string`)  
+`RegisterClientAssets`(asset: `string`)  
 
 ## Parameters:
 1. `asset`: Path to the asset (relative to the resource directory).
@@ -22,7 +22,7 @@ A simple shared.lua entity using a custom asset
 
 ```lua
 -- Registers the script client-side
-RegisterClientScripts()
+RegisterClientScript()
 -- Registers box.png as a client-side asset
 RegisterClientAssets("box.png")
 
