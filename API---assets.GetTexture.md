@@ -1,7 +1,7 @@
 # [API:](API) [assets](API#-assets).GetTexture <img src="images/shared_16.svg" width="32" />
 
 ## Description:
-Retrieves an handle to a texture file, loading it if necessary.  
+Retrieves an handle to a texture file, loading it if necessary.
 If the texture file cannot be loaded for some reason, this function returns nil.
 
 ## Prototype:
@@ -16,6 +16,19 @@ If the texture file cannot be loaded for some reason, this function returns nil.
 ## Remarks:
 1. If the texture is not already loaded, it will be loaded during this call (which may take some time).
 2. <img src="images/client_16.svg" width="16" /> This function will fail if the image file has not been registered server-side using [RegisterClientAssets](API---Global-RegisterClientAssets), independently from the file existence on the host filesystem.
+3. Only the following extensions are supported:
+    - bmp
+    - dds
+    - gif
+    - hdr
+    - jpg / jpeg
+    - pcx
+    - pic
+    - png
+    - ppm
+    - pgm
+    - psd
+    - tga
 
 ## Example code
 

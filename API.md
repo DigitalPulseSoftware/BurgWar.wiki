@@ -1,6 +1,6 @@
 # Free functions
 
-### <img src="images/shared_16.svg" width="24" /> Global 
+### <img src="images/shared_16.svg" width="24" /> Global
 - <img src="images/shared_16.svg" width="20" /> [assert](API---assert)
 - <img src="images/shared_16.svg" width="20" /> [include](API---include)
 - <img src="images/shared_16.svg" width="20" /> [print](API---pprint)
@@ -16,7 +16,7 @@
 - <img src="images/shared_16.svg" width="20" /> [assets.GetTexture](API---assets.GetTexture)
 
 ### <img src="images/shared_16.svg" width="24" /> match
-- <img src="images/server_16.svg" width="20" /> [match.BroadcastPacket](API---match.BroadcastPacket) 
+- <img src="images/server_16.svg" width="20" /> [match.BroadcastPacket](API---match.BroadcastPacket)
 - <img src="images/shared_16.svg" width="20" /> [match.CreateEntity](API---match.CreateEntity)
 - <img src="images/server_16.svg" width="20" /> [match.CreateWeapon](API---match.CreateWeapon)
 - <img src="images/client_16.svg" width="20" /> [match.GetCamera](API---match.GetCamera)
@@ -33,8 +33,8 @@
 - <img src="images/shared_16.svg" width="20" /> [packet.NewPacket](API---packet.NewPacket)
 - <img src="images/shared_16.svg" width="20" /> [packet.SetHandler](API---packet.SetHandler)
 
-### <img src="images/shared_16.svg" width="24" /> particle
-- <img src="images/shared_16.svg" width="20" /> [particle.CreateGroup](API---particle.CreateGroup)
+### <img src="images/client_16.svg" width="24" /> particle
+- <img src="images/client_16.svg" width="20" /> [particle.CreateGroup](API---particle.CreateGroup)
 
 ### <img src="images/shared_16.svg" width="24" /> physics
 - <img src="images/shared_16.svg" width="20" /> [physics.CreateDampenedSpringConstraint](API---physics.CreateDampenedSpringConstraint)
@@ -45,20 +45,20 @@
 - <img src="images/shared_16.svg" width="20" /> [physics.Trace](API---physics.Trace)
 - <img src="images/shared_16.svg" width="20" /> [physics.TraceMultiple](API---physics.TraceMultiple)
 
-### <img src="images/shared_16.svg" width="24" /> render 
-- <img src="images/shared_16.svg" width="20" /> [render.GetFrameTime](API---render.GetFrameTime)
+### <img src="images/client_16.svg" width="24" /> render
+- <img src="images/client_16.svg" width="20" /> [render.GetFrameTime](API---render.GetFrameTime)
 
 ### <img src="images/shared_16.svg" width="24" /> scripts
 - <img src="images/shared_16.svg" width="20" /> [script.ReloadAll](API---script.ReloadAll)
 
-### <img src="images/shared_16.svg" width="24" /> sound
-- <img src="images/shared_16.svg" width="20" /> [sound.CreateMusicFromFile](API---sound.CreateMusicFromFile)
+### <img src="images/client_16.svg" width="24" /> sound
+- <img src="images/client_16.svg" width="20" /> [sound.CreateMusicFromFile](API---sound.CreateMusicFromFile)
 
 ### <img src="images/shared_16.svg" width="24" /> timer
 - <img src="images/shared_16.svg" width="20" /> [timer.Create](API---timer.Create)
+- <img src="images/shared_16.svg" width="20" /> [timer.Sleep](API---timer.Sleep)
 
 # Classes
 
 ### <img src="images/shared_16.svg" width="24" /> [Texture](Texture)
 - <img src="images/shared_16.svg" width="20" /> [texture:GetSize()](API---Texture：GetSize())
-
