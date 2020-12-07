@@ -1,3 +1,5 @@
+# Free functions
+
 ### <img src="images/shared_16.svg" width="24" /> Global 
 - <img src="images/shared_16.svg" width="20" /> [include](API---include)
 - <img src="images/shared_16.svg" width="20" /> [print](API---pprint)
@@ -53,3 +55,9 @@
 
 ### <img src="images/shared_16.svg" width="24" /> timer
 - <img src="images/shared_16.svg" width="20" /> [timer.Create](API---timer.Create)
+
+# Classes
+
+### <img src="images/shared_16.svg" width="24" /> [Texture](Texture)
+- <img src="images/shared_16.svg" width="20" /> [texture:GetSize()](API---Texture:GetSize())
+
