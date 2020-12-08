@@ -1,7 +1,7 @@
 # [API:](API) GetMetatable <img src="images/shared_16.svg" width="32" /> 
 
 ## Description:
-Retrieves a global metatable, previously registered with [RegisterMetatable](API---RegisterMetatable), by its name.
+Retrieves a global metatable, previously registered with [RegisterMetatable]RegisterMetatable), by its name.
 
 ## Prototype:
 `GetMetatable`(name: `string`) -> mt: `table` | `nil`

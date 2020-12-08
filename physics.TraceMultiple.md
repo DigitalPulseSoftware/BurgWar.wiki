@@ -19,4 +19,4 @@ Trace a ray between two positions and calls a function for every hit entity.
 
 ## Remarks:
 1. There is not particular order in which the callback will be called, if you want to have code executed for every entity a particular order, for example nearest to furthest you have to store all entities in a table and order it by fraction once this function returns and iterate from there.
-2. If you're only interested with the nearest hit, consider using the more efficient [physics.Trace](API---physics.Trace) function.
+2. If you're only interested with the nearest hit, consider using the more efficient [physics.Trace]physics.Trace) function.

@@ -3,7 +3,7 @@
 ## Description:
 Prints its parameter to the execution output in a pretty way.
 
-This function does the same as [print](API---print) but is able to pretty-print tables.
+This function does the same as [print]print) but is able to pretty-print tables.
 
 ## Prototype:
 `pprint`(...)  
@@ -13,7 +13,7 @@ This function does the same as [print](API---print) but is able to pretty-print 
 
 ## Remarks:
 2. This function takes variadic parameters, which means it can take from `0` to `n` parameters.
-3. All parameters are converted to string as if [tostring](API---tostring) (with the second parameter set to true) was called on them before passing them to this function.
+3. All parameters are converted to string as if [tostring]tostring) (with the second parameter set to true) was called on them before passing them to this function.
 4. When called with more than one argument, each printed argument will be separated by a tabulation (`\t` character)
 
 ## Example code

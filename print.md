@@ -12,7 +12,7 @@ Prints its parameter to the execution output.
 ## Remarks:
 1. This function is from the Lua standard (see [print](https://www.lua.org/manual/5.4/manual.html#pdf-print) in the official Lua manual).
 2. This function takes variadic parameters, which means it can take from `0` to `n` parameters.
-3. All parameters are converted to string as if [tostring](API---tostring) was called on them before passing them to this function.
+3. All parameters are converted to string as if [tostring]tostring) was called on them before passing them to this function.
 4. When called with more than one argument, each printed argument will be separated by a tabulation (`\t` character)
 
 ## Example code

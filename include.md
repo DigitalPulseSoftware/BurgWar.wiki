@@ -12,7 +12,7 @@ An error occurring during loading will trigger an error in the script executing 
 1. `asset`: Path to the file (relative to the current file).
 
 ## Remarks:
-1. <img src="images/client_16.svg" width="16" /> Only scripts registered using [RegisterClientScript](API---RegisterClientScript) server-side can be included client-side. If a client script tries to include a non-registered script file it will not be found by the game (independently of the file existence on the dive).  
+1. <img src="images/client_16.svg" width="16" /> Only scripts registered using [RegisterClientScript]RegisterClientScript) server-side can be included client-side. If a client script tries to include a non-registered script file it will not be found by the game (independently of the file existence on the dive).  
 
 ## Example code
 

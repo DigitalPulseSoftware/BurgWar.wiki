@@ -8,9 +8,8 @@ Although its named commonly implies a GPU image, it's only the case client-side,
 
 None, instances can only be obtained using functions from this list:
 
-- [assets.GetTexture](API---assets.GetTexture)
+- [assets.GetTexture]assets.GetTexture)
 
 ## Methods
 
-- <img src="images/shared_16.svg" width="20" /> [texture:GetSize()](API---Texture：GetSize())
-
+- <img src="images/shared_16.svg" width="20" /> [texture:GetSize()]Texture：GetSize())
