@@ -11,7 +11,7 @@ Allowed particle types:
 
 ## Parameters:
 1. `maxParticleCount`: A maximum count of particles that will be handled by this group.
-2. `particleType`: A function that will be called when a packet of this kind is retrieved (`nil` can be used to disable this handler).
+2. `particleType`: The type of particle to create.
 
 ## Returns:
 1. `group`: The newly created `ParticleGroup`.
