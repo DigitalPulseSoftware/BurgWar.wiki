@@ -15,7 +15,7 @@ Trace a ray between two positions and calls a function for every hit entity.
     - fraction: `number` : A number ranging from 0 to 1 indicating how far the ray travelled before hitting the entity.
     - hitPos: `vec2` : The hit position.
     - hitNormal: `vec2` : The hit position.
-    - hitEntity: `entity` : The hit entity.
+    - hitEntity: `Entity` : The hit entity.
 
 ## Remarks:
 1. There is not particular order in which the callback will be called, if you want to have code executed for every entity a particular order, for example nearest to furthest you have to store all entities in a table and order it by fraction once this function returns and iterate from there.

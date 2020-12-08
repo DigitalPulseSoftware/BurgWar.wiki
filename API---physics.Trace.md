@@ -17,4 +17,4 @@ Trace a ray between two positions and returns the first hit entity data.
     - fraction: `number` : A number ranging from 0 to 1 indicating how far the ray travelled before hitting the entity.
     - hitPos: `vec2` : The hit position.
     - hitNormal: `vec2` : The hit position.
-    - hitEntity: `entity` : The hit entity.
+    - hitEntity: `Entity` : The hit entity.

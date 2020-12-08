@@ -4,7 +4,7 @@
 Creates a pin constraint between two entities.
 
 ## Prototype:
-`physics.CreatePinConstraint`(first: `entity`, second: `entity`, firstAnchor: `vec2`, secondAnchor: `vec2`) -> constraint: `PinConstraint`
+`physics.CreatePinConstraint`(first: `Entity`, second: `Entity`, firstAnchor: `vec2`, secondAnchor: `vec2`) -> constraint: `PinConstraint`
 
 ## Parameters:
 1. `first`: First entity of the constraint.

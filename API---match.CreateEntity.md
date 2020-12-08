@@ -4,7 +4,7 @@
 Creates a new entity in the match.
 
 ## Prototype:
-`match.CreateEntity`(parameters: `table`) -> entity: `entity`
+`match.CreateEntity`(parameters: `table`) -> entity: `Entity`
 
 ## Parameters:
 1. `parameters`: A table describing all parameters to create the entity.  

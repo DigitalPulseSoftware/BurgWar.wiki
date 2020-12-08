@@ -4,7 +4,7 @@
 Creates a rotary limit constraint between two entities.
 
 ## Prototype:
-`physics.CreateRotaryLimitConstraint`(first: `entity`, second: `entity`, minAngle: `number`, maxAngle: `number`) -> constraint: `RotaryLimitConstraint`
+`physics.CreateRotaryLimitConstraint`(first: `Entity`, second: `Entity`, minAngle: `number`, maxAngle: `number`) -> constraint: `RotaryLimitConstraint`
 
 ## Parameters:
 1. `first`: First entity of the constraint.

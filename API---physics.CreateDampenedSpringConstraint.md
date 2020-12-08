@@ -4,7 +4,7 @@
 Creates a spring constraint between two entities.
 
 ## Prototype:
-`physics.CreateDampenedSpringConstraint`(first: `entity`, second: `entity`, firstAnchor: `vec2`, secondAnchor: `vec2`, restLength: `number`, stiffness: `number`, damping: `number`) -> constraint: `DampedSpringConstraint`
+`physics.CreateDampenedSpringConstraint`(first: `Entity`, second: `Entity`, firstAnchor: `vec2`, secondAnchor: `vec2`, restLength: `number`, stiffness: `number`, damping: `number`) -> constraint: `DampedSpringConstraint`
 
 ## Parameters:
 1. `first`: First entity of the constraint.

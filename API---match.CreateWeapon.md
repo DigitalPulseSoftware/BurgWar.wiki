@@ -4,13 +4,13 @@
 Creates a new weapon in the match.
 
 ## Prototype:
-`match.CreateWeapon`(parameters: `table`) -> weapon: `weapon`
+`match.CreateWeapon`(parameters: `table`) -> weapon: `Weapon`
 
 ## Parameters:
 1. `parameters`: A table describing all parameters to create the weapon.
     Possible fields:
     - (Mandatory) Type: `string` : The entity class full name (e.g. "weapon_sword")
-    - (Mandatory) Owner: `entity` : A reference to the entity which will own this weapon.
+    - (Mandatory) Owner: `Entity` : A reference to the entity which will own this weapon.
     - (Optional) Properties: `table` : A table giving a value for every property of the weapon class (some of which may be mandatory).
 
 ## Returns:

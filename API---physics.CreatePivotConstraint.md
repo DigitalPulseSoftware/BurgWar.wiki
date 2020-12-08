@@ -4,7 +4,7 @@
 Creates a pivot constraint between two entities.
 
 ## Prototype:
-`physics.CreatePivotConstraint`(first: `entity`, second: `entity`, firstAnchor: `vec2`, secondAnchor: `vec2`) -> constraint: `PivotConstraint`
+`physics.CreatePivotConstraint`(first: `Entity`, second: `Entity`, firstAnchor: `vec2`, secondAnchor: `vec2`) -> constraint: `PivotConstraint`
 
 ## Parameters:
 1. `first`: First entity of the constraint.
