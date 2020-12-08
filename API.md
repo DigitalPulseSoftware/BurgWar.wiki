@@ -60,8 +60,6 @@
 
 # Classes
 
-### <img src="images/shared_16.svg" width="24" /> [BasicPlayerMovementController](BasicPlayerMovementController)
-
 ### <img src="images/client_16.svg" width="24" /> [Camera](Camera)
 - <img src="images/client_16.svg" width="20" /> [Camera:GetFOV](Camera：GetFOV)
 - <img src="images/client_16.svg" width="20" /> [Camera:GetPosition](Camera：GetPosition)
@@ -83,7 +81,17 @@
 - <img src="images/shared_16.svg" width="20" /> [Constraint:SetErrorBias](Constraint：SetErrorBias)
 - <img src="images/shared_16.svg" width="20" /> [Constraint:SetMaxForce](Constraint：SetMaxForce)
 
-### <img src="images/client_16.svg" width="24" /> [DummyInputController](DummyInputController)
+  **Inherited by:**
+  - ### <img src="images/shared_16.svg" width="24" /> [PivotConstraint](PivotConstraint)
+  - ### <img src="images/shared_16.svg" width="24" /> [PinConstraint](PinConstraint)
+    - <img src="images/shared_16.svg" width="20" /> [PinConstraint:GetDistance](PinConstraint：GetDistance)
+    - <img src="images/shared_16.svg" width="20" /> [PinConstraint:SetDistance](PinConstraint：SetDistance)
+  - ### <img src="images/shared_16.svg" width="24" /> [RotaryLimitConstraint](RotaryLimitConstraint)
+    - <img src="images/shared_16.svg" width="20" /> [RotaryLimitConstraint:GetMaxAngle](RotaryLimitConstraint：GetMaxAngle)
+    - <img src="images/shared_16.svg" width="20" /> [RotaryLimitConstraint:GetMinAngle](RotaryLimitConstraint：GetMinAngle)
+    - <img src="images/shared_16.svg" width="20" /> [RotaryLimitConstraint:SetMaxAngle](RotaryLimitConstraint：SetMaxAngle)
+    - <img src="images/shared_16.svg" width="20" /> [RotaryLimitConstraint:SetMinAngle](RotaryLimitConstraint：SetMinAngle)
+  - ### <img src="images/shared_16.svg" width="24" /> [SpringConstraint](SpringConstraint)
 
 ### <img src="images/shared_16.svg" width="24" /> [IncomingNetworkPacket](IncomingNetworkPacket)
 - <img src="images/shared_16.svg" width="20" /> [IncomingNetworkPacket:ReadCompressedInteger](IncomingNetworkPacket：ReadCompressedInteger)
@@ -95,6 +103,8 @@
 - <img src="images/shared_16.svg" width="20" /> [IncomingNetworkPacket:ReadVector2](IncomingNetworkPacket：ReadVector2)
 
 ### <img src="images/client_16.svg" width="24" /> [InputController](InputController)
+**Inherited by:**  
+  - ### <img src="images/client_16.svg" width="24" /> [DummyInputController](DummyInputController)
 
 ### <img src="images/client_16.svg" width="24" /> [Music](Music)
 - <img src="images/client_16.svg" width="20" /> [Music:EnableLooping](Music：EnableLooping)
@@ -109,8 +119,6 @@
 - <img src="images/client_16.svg" width="20" /> [Music:SetPlayingOffset](Music：SetPlayingOffset)
 - <img src="images/client_16.svg" width="20" /> [Music:Stop](Music：Stop)
 
-### <img src="images/shared_16.svg" width="24" /> [NoclipPlayerMovementController](NoclipPlayerMovementController)
-
 ### <img src="images/shared_16.svg" width="24" /> [OutgoingNetworkPacket](OutgoingNetworkPacket)
 - <img src="images/shared_16.svg" width="20" /> [OutgoingNetworkPacket:WriteCompressedInteger](OutgoingNetworkPacket：WriteCompressedInteger)
 - <img src="images/shared_16.svg" width="20" /> [OutgoingNetworkPacket:WriteCompressedUnsigned](OutgoingNetworkPacket：WriteCompressedUnsigned)
@@ -121,6 +129,10 @@
 - <img src="images/shared_16.svg" width="20" /> [OutgoingNetworkPacket:WriteVector2](OutgoingNetworkPacket：WriteVector2)
 
 ### <img src="images/shared_16.svg" width="24" /> [PlayerMovementController](PlayerMovementController)
+**Inherited by:**  
+  - ### <img src="images/shared_16.svg" width="24" /> [BasicPlayerMovementController](BasicPlayerMovementController)
+  - ### <img src="images/shared_16.svg" width="24" /> [NoclipPlayerMovementController](NoclipPlayerMovementController)
+
 
 ### <img src="images/client_16.svg" width="24" /> [ParticleGroup](ParticleGroup)
 - <img src="images/client_16.svg" width="20" /> [ParticleGroup:AddController](ParticleGroup：AddController)
@@ -129,12 +141,6 @@
 - <img src="images/client_16.svg" width="20" /> [ParticleGroup:GetParticleCount](ParticleGroup：GetParticleCount)
 - <img src="images/client_16.svg" width="20" /> [ParticleGroup:Kill](ParticleGroup：Kill)
 - <img src="images/client_16.svg" width="20" /> [ParticleGroup:SetRenderer](ParticleGroup：SetRenderer)
-
-### <img src="images/shared_16.svg" width="24" /> [PinConstraint](PinConstraint)
-- <img src="images/shared_16.svg" width="20" /> [PinConstraint:GetDistance](PinConstraint：GetDistance)
-- <img src="images/shared_16.svg" width="20" /> [PinConstraint:SetDistance](PinConstraint：SetDistance)
-
-### <img src="images/shared_16.svg" width="24" /> [PivotConstraint](PivotConstraint)
 
 ### <img src="images/shared_16.svg" width="24" /> [Player](Player)
 - <img src="images/server_16.svg" width="20" /> [Player:GetControlledEntity](Player：GetControlledEntity)
@@ -154,12 +160,6 @@
 - <img src="images/shared_16.svg" width="20" /> [RandomEngine:Generate](RandomEngine：Generate)
 - <img src="images/shared_16.svg" width="20" /> [RandomEngine:Seed](RandomEngine：Seed)
 
-### <img src="images/shared_16.svg" width="24" /> [RotaryLimitConstraint](RotaryLimitConstraint)
-- <img src="images/shared_16.svg" width="20" /> [RotaryLimitConstraint:GetMaxAngle](RotaryLimitConstraint：GetMaxAngle)
-- <img src="images/shared_16.svg" width="20" /> [RotaryLimitConstraint:GetMinAngle](RotaryLimitConstraint：GetMinAngle)
-- <img src="images/shared_16.svg" width="20" /> [RotaryLimitConstraint:SetMaxAngle](RotaryLimitConstraint：SetMaxAngle)
-- <img src="images/shared_16.svg" width="20" /> [RotaryLimitConstraint:SetMinAngle](RotaryLimitConstraint：SetMinAngle)
-
 ### <img src="images/client_16.svg" width="24" /> [Scoreboard](Scoreboard)
 - <img src="images/client_16.svg" width="20" /> [Scoreboard:AddColumn](Scoreboard：AddColumn)
 - <img src="images/client_16.svg" width="20" /> [Scoreboard:AddTeam](Scoreboard：AddTeam)
@@ -169,8 +169,6 @@
 
 ### <img src="images/client_16.svg" width="24" /> [Sound](Sound)
 - <img src="images/client_16.svg" width="20" /> [Sound:Stop](Sound：Stop)
-
-### <img src="images/shared_16.svg" width="24" /> [SpringConstraint](SpringConstraint)
 
 ### <img src="images/client_16.svg" width="24" /> [Sprite](Sprite)
 - <img src="images/client_16.svg" width="20" /> [Sprite:GetOrigin](Sprite：GetOrigin)
