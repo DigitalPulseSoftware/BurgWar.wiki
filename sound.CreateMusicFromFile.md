@@ -14,8 +14,8 @@ Opens a music from a file path.
 2. `err`: If `music` is nil, an error message containing the reason this function failed.
 
 ## Remarks:
-1. This function will fail if the image file has not been registered server-side using [RegisterClientAssets]Global-RegisterClientAssets), independently from the file existence on the host filesystem.
-2. Contrary to functions like [assets.GetTexture]assets.GetTexture), this function will always instantiate a new Music every call, even if another one already exists.
+1. This function will fail if the image file has not been registered server-side using [RegisterClientAssets](Global-RegisterClientAssets), independently from the file existence on the host filesystem.
+2. Contrary to functions like [assets.GetTexture](assets.GetTexture), this function will always instantiate a new Music every call, even if another one already exists.
 3. Only the following extensions are supported:
     - aiff
     - au

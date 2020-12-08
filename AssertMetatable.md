@@ -13,7 +13,7 @@ This function is useful to check if an object is of the right type when getting 
 2. `name`: The expected metatable identifier.
 
 ## Returns:
-1. `t`: `t` parameter, this is for convenience (as [assert]assert) does).
+1. `t`: `t` parameter, this is for convenience (as [assert](assert) does).
 
 ## Example code
 
