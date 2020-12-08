@@ -1,19 +1,23 @@
-# Element event:CollisionStart
+# Element event:CollisionStart <img src="images/shared_16.svg" width="32" /> 
 
-**Side:** Server | Client  
+## Description:
+Called whenever this element collides with another one.  
 
-**Description:** Called whenever this element collides with another one.  
-**Returns:** `false` to prevent the collision, `true` to let the collision go on.  
-**Return combination:** &&
+## Returns:
+`false` to prevent the collision, `true` to let the collision go on.
 
-**Parameters:**
+## Return combination:
+&&
+
+## Parameters:
 1. `self`: Triggered entity.
 2. `other`: Triggering entity.
 
 
-**Remarks:** `EnableCollisionCallbacks` must have been called on the entity for this event to trigger.
+## Remarks:
+`EnableCollisionCallbacks` must have been called on the entity for this event to trigger.
 
-**Example code**:
+## Example code:
 
 ```lua
 entity:On("Init", function (self)
