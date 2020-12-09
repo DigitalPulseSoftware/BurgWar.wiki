@@ -3,7 +3,7 @@
 ### <img src="images/shared_16.svg" width="24" /> Global
 - <img src="images/shared_16.svg" width="20" /> [assert](assert)
 - <img src="images/shared_16.svg" width="20" /> [include](include)
-- <img src="images/shared_16.svg" width="20" /> [print](pprint)
+- <img src="images/shared_16.svg" width="20" /> [print](print)
 - <img src="images/shared_16.svg" width="20" /> [pprint](pprint)
 - <img src="images/shared_16.svg" width="20" /> [tostring](tostring)
 - <img src="images/shared_16.svg" width="20" /> [AssertMetatable](AssertMetatable)
