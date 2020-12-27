@@ -24,6 +24,7 @@
 - <img src="images/shared_16.svg" width="20" /> [match.GetGamemode](match.GetGamemode)
 - <img src="images/shared_16.svg" width="20" /> [match.GetLocalTick](match.GetLocalTick)
 - <img src="images/shared_16.svg" width="20" /> [match.GetMilliseconds](match.GetMilliseconds)
+- <img src="images/shared_16.svg" width="20" /> [match.GetPlayerByIndex](match.GetPlayerByIndex)
 - <img src="images/shared_16.svg" width="20" /> [match.GetPlayers](match.GetPlayers)
 - <img src="images/shared_16.svg" width="20" /> [match.GetSeconds](match.GetSeconds)
 - <img src="images/shared_16.svg" width="20" /> [match.GetTick](match.GetTick)
