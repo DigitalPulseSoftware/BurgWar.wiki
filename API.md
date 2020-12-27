@@ -168,6 +168,7 @@
 - <img src="images/client_16.svg" width="20" /> [Scoreboard:AddTeam](Scoreboard：AddTeam)
 - <img src="images/client_16.svg" width="20" /> [Scoreboard:RegisterPlayer](Scoreboard：RegisterPlayer)
 - <img src="images/client_16.svg" width="20" /> [Scoreboard:UnregisterPlayer](Scoreboard：UnregisterPlayer)
+- <img src="images/client_16.svg" width="20" /> [Scoreboard:UpdatePlayerTeam](Scoreboard：UpdatePlayerTeam)
 - <img src="images/client_16.svg" width="20" /> [Scoreboard:UpdatePlayerValue](Scoreboard：UpdatePlayerValue)
 
 ### <img src="images/client_16.svg" width="24" /> [Sound](Sound)
