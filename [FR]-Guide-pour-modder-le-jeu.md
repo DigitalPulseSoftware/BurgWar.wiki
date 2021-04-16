@@ -22,9 +22,9 @@ Pour plus de détails sur la façon dont le réseau du jeu fonctionne, vous pouv
 
 Les scripts gameplay sont donc exécutés côté serveur et côté client, bien qu'une grosse partie du code puisse être commune, certaines fonctions ne sont accessibles qu'à l'un des deux côtés, les scripts sont donc souvent séparés en partie client (cl_*.lua), partie serveur (sv_*.lua) et commun (sh_*.lua).  
 Il existe donc des variables globales pour déterminer de quel côté un script est exécuté : 
-- `SERVER`: Vrai côté serveur
-- `CLIENT`: Vrai côté client (et éditeur de map)
-- `EDITOR`: Vrai côté éditeur de map
+- `SERVER`: `true` si le script est exécuté côté serveur, `false` sinon.
+- `CLIENT`: `true` si le script est exécuté côté client (ou éditeur de map), `false` sinon.
+- `EDITOR`: `true` si le script est exécuté par l'éditeur de map (pendant l'édition), `false` sinon.
 
 # Où trouver le code gameplay et comment le modifier
 
