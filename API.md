@@ -16,12 +16,15 @@
 - <img src="images/shared_16.svg" width="20" /> [assets.GetTexture](assets.GetTexture)
 
 ### <img src="images/shared_16.svg" width="24" /> match
+- <img src="images/server_16.svg" width="20" /> [match.BroadcastChatMessage](match.BroadcastChatMessage)
 - <img src="images/server_16.svg" width="20" /> [match.BroadcastPacket](match.BroadcastPacket)
 - <img src="images/shared_16.svg" width="20" /> [match.CreateEntity](match.CreateEntity)
 - <img src="images/server_16.svg" width="20" /> [match.CreateWeapon](match.CreateWeapon)
 - <img src="images/client_16.svg" width="20" /> [match.GetCamera](match.GetCamera)
 - <img src="images/shared_16.svg" width="20" /> [match.GetEntitiesByClass](match.GetEntitiesByClass)
+- <img src="images/shared_16.svg" width="20" /> [match.GetEntityByUniqueId](match.GetEntityByUniqueId)
 - <img src="images/shared_16.svg" width="20" /> [match.GetGamemode](match.GetGamemode)
+- <img src="images/shared_16.svg" width="20" /> [match.GetLayerCount](match.GetLayerCount)
 - <img src="images/shared_16.svg" width="20" /> [match.GetLocalTick](match.GetLocalTick)
 - <img src="images/shared_16.svg" width="20" /> [match.GetMilliseconds](match.GetMilliseconds)
 - <img src="images/shared_16.svg" width="20" /> [match.GetPlayerByIndex](match.GetPlayerByIndex)
@@ -29,6 +32,7 @@
 - <img src="images/shared_16.svg" width="20" /> [match.GetSeconds](match.GetSeconds)
 - <img src="images/shared_16.svg" width="20" /> [match.GetTick](match.GetTick)
 - <img src="images/shared_16.svg" width="20" /> [match.GetTickDuration](match.GetTickDuration)
+- <img src="images/server_16.svg" width="20" /> [match.ResetTerrain](match.ResetTerrain)
 
 ### <img src="images/shared_16.svg" width="24" /> packet
 - <img src="images/shared_16.svg" width="20" /> [packet.NewPacket](packet.NewPacket)
@@ -76,6 +80,8 @@
 ### <img src="images/shared_16.svg" width="24" /> [Constraint](Constraint)
 - <img src="images/shared_16.svg" width="20" /> [Constraint:EnableBodyCollision](Constraint：EnableBodyCollision)
 - <img src="images/shared_16.svg" width="20" /> [Constraint:GetErrorBias](Constraint：GetErrorBias)
+- <img src="images/shared_16.svg" width="20" /> [Constraint:GetLastForce](Constraint：GetMaxForce)
+- <img src="images/shared_16.svg" width="20" /> [Constraint:GetLastImpulse](Constraint：GetLastImpulse)
 - <img src="images/shared_16.svg" width="20" /> [Constraint:GetMaxForce](Constraint：GetMaxForce)
 - <img src="images/shared_16.svg" width="20" /> [Constraint:IsBodyCollisionEnabled](Constraint：IsBodyCollisionEnabled)
 - <img src="images/shared_16.svg" width="20" /> [Constraint:Remove](Constraint：Remove)
@@ -95,6 +101,7 @@
   - ### <img src="images/shared_16.svg" width="24" /> [SpringConstraint](SpringConstraint)
 
 ### <img src="images/shared_16.svg" width="24" /> [IncomingNetworkPacket](IncomingNetworkPacket)
+- <img src="images/shared_16.svg" width="20" /> [IncomingNetworkPacket:ReadBoolean](IncomingNetworkPacket：ReadBoolean)
 - <img src="images/shared_16.svg" width="20" /> [IncomingNetworkPacket:ReadColor](IncomingNetworkPacket：ReadColor)
 - <img src="images/shared_16.svg" width="20" /> [IncomingNetworkPacket:ReadCompressedInteger](IncomingNetworkPacket：ReadCompressedInteger)
 - <img src="images/shared_16.svg" width="20" /> [IncomingNetworkPacket:ReadCompressedUnsigned](IncomingNetworkPacket：ReadCompressedUnsigned)
@@ -122,6 +129,7 @@
 - <img src="images/client_16.svg" width="20" /> [Music:Stop](Music：Stop)
 
 ### <img src="images/shared_16.svg" width="24" /> [OutgoingNetworkPacket](OutgoingNetworkPacket)
+- <img src="images/shared_16.svg" width="20" /> [OutgoingNetworkPacket:WriteBoolean](OutgoingNetworkPacket：WriteBoolean)
 - <img src="images/shared_16.svg" width="20" /> [OutgoingNetworkPacket:WriteColor](OutgoingNetworkPacket：WriteColor)
 - <img src="images/shared_16.svg" width="20" /> [OutgoingNetworkPacket:WriteCompressedInteger](OutgoingNetworkPacket：WriteCompressedInteger)
 - <img src="images/shared_16.svg" width="20" /> [OutgoingNetworkPacket:WriteCompressedUnsigned](OutgoingNetworkPacket：WriteCompressedUnsigned)
@@ -223,6 +231,7 @@
 - <img src="images/shared_16.svg" width="20" /> [Element:IsEnabled](Element：IsEnabled)
 - <img src="images/shared_16.svg" width="20" /> [Element:IsLookingRight](Element：IsLookingRight)
 - <img src="images/shared_16.svg" width="20" /> [Element:IsValid](Element：IsValid)
+- <img src="images/shared_16.svg" width="20" /> [Element:Kill](Element：Kill)
 - <img src="images/shared_16.svg" width="20" /> [Element:On](Element：On)
 - <img src="images/shared_16.svg" width="20" /> [Element:OnAsync](Element：OnAsync)
 - <img src="images/client_16.svg" width="20" /> [Element:PlaySound](Element：PlaySound)
@@ -259,7 +268,6 @@
     - <img src="images/shared_16.svg" width="20" /> [Entity:InitRigidBody](Entity：InitRigidBody)
     - <img src="images/shared_16.svg" width="20" /> [Entity:IsPlayerOnGround](Entity：IsPlayerOnGround)
     - <img src="images/shared_16.svg" width="20" /> [Entity:IsSleeping](Entity：IsSleeping)
-    - <img src="images/shared_16.svg" width="20" /> [Entity:Kill](Entity：Kill)
     - <img src="images/shared_16.svg" width="20" /> [Entity:OverrideMovementController](Entity：OverrideMovementController)
     - <img src="images/shared_16.svg" width="20" /> [Entity:Remove](Entity：Remove)
     - <img src="images/server_16.svg" width="20" /> [Entity:RemoveWeapon](Entity：RemoveWeapon)
